@@ -1,0 +1,105 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+    background-color: #121620;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+}
+
+.calculator-card {
+    background: #181c24;
+    padding: 2.5rem;
+    border-radius: 20px;
+    width: 360px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+h1 {
+    color: #f1f3f5;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.subtitle {
+    color: #868e96;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+/* Soft Dark Input Field */
+input[type="date"] {
+    width: 100%;
+    padding: 14px 16px;
+    background: #212529;
+    border: 1px solid #343a40;
+    border-radius: 12px;
+    color: #f8f9fa;
+    font-size: 1rem;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Eye friendly non-neon focus accent */
+input[type="date"]:focus {
+    border-color: #4dabf7;
+    background: #22272e;
+    box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.15);
+}
+
+/* Smooth Matte Metallic Blue Button (Zero Eye-Strain) */
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 1.5rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    /* Soft premium steel blue tone */
+    background: #2b6cb0; 
+    box-shadow: 0 4px 12px rgba(100, 136, 173, 0.2);
+    /* Smooth transitions for look and feel */
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+/* Gentle Button Hover State (No glow bursts) */
+button:hover {
+    background-color: #2c5282; /* Slightly darker rich tone on hover */
+    box-shadow: 0 6px 16px rgba(115, 147, 182, 0.3);
+}
+
+/* Button Pressed State */
+button:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 6px rgba(87, 118, 151, 0.548);
+}
+
+/* Calm Soothing Result Text Style */
+.result {
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #63b3ed; /* Pleasant, readable light blue */
+    opacity: 0;
+    transform: translateY(8px);
+    transition: all 0.3s ease-out;
+}
+
+/* Revealed by JavaScript */
+.result.show {
+    opacity: 1;
+    transform: translateY(0);
+}
